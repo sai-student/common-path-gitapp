@@ -1,0 +1,2 @@
+Account Type: Savings
+Minimum Balance: 5000
