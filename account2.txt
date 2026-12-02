@@ -1,2 +1,2 @@
 Account Type: Savings
-Minimum Balance: 1000
+Minimum Balance: 2000
